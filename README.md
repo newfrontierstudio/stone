@@ -5,6 +5,9 @@
 
 [ダウンロード / Download](https://github.com/newfrontierstudio/stone/releases/latest)
 
+Latest: stone 0.3.88
+https://github.com/newfrontierstudio/stone/releases/tag/v0.3.88
+
 stone is a dedicated video file browser for Windows, built for people who work with footage. Open a folder and your clips are simply there, as thumbnails — no importing, no library database to maintain.
 
 Hover over a thumbnail and it grows into a large preview. Move the pointer sideways and the preview scrubs through the clip, so you can check the content of a shot without opening a player. Resolution, frame rate and duration are shown for every file.
